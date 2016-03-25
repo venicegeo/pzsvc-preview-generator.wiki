@@ -26,3 +26,26 @@ Use sample working payload:
 
 Service will download the file from "pz-svcs-prevgen" s3 bucket and crop it with given bounding box info. The cropped result tif will be uploaded back up to s3 bucket "pz-svcs-prevgen-output": https://console.aws.amazon.com/s3/home?region=us-east-1#&bucket=pz-svcs-prevgen-output&prefix=
 
+
+If all goes well, the resulting received payload will be a DataResource type:
+```
+{
+  "dataType": {
+    "type": "raster",
+    "location": {
+      "type": "s3",
+      "bucketName": "pz-svcs-prevgen",
+      "fileName": "478788dc-ac85-4a85-a75c-cbb352620667-NASA-GDEM-10km-colorized.tif",
+      "domainName": "s3.amazonaws.com"
+    },
+    "mimeType": "image/tiff"
+  },
+  "metadata": {
+    "name": "External Crop Raster Service",
+    "id": "478788dc-ac85-4a85-a75c-cbb352620667-NASA-GDEM-10km-colorized.tif",
+    "description": "Service that takes payload containing S3 location and bounding box for some raster file, downloads, crops and uploads the crop back up to s3.",
+    "url": "http://host:8086/crop",
+    "method": "POST"
+  }
+}
+```
