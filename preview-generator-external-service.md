@@ -7,7 +7,8 @@ url:
 https://pz-svcs-prevgen.stage.geointservices.io/crop
 
 sample working payload:
-```{
+<code class="prettyprint">
+{
 	"source": {
 		"domain": "s3.amazonaws.com",
 		"bucketName": "pz-svcs-prevgen",
@@ -21,4 +22,4 @@ sample working payload:
 		"maxy": 70.00
 	}
 }
-```
+</code>
