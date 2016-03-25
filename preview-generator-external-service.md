@@ -7,19 +7,19 @@ url:
 https://pz-svcs-prevgen.stage.geointservices.io/crop
 
 sample working payload:
-<code class="prettyprint">
+```
 {
-	"source": {
-		"domain": "s3.amazonaws.com",
-		"bucketName": "pz-svcs-prevgen",
-		"fileName": "NASA-GDEM-10km-colorized.tif"
-	},
-	"function": "crop",
-	"bounds": {
-		"minx": -140.00,
-		"miny": 10.00,
-		"maxx": -60.00,
-		"maxy": 70.00
-	}
+    "source": {
+        "domain": "s3.amazonaws.com",
+        "bucketName": "pz-svcs-prevgen",
+        "fileName": "NASA-GDEM-10km-colorized.tif"
+    },
+    "function": "crop",
+    "bounds": {
+        "minx": -140.00,
+        "miny": 10.00,
+        "maxx": -60.00,
+        "maxy": 70.00
+    }
 }
-</code>
+```
