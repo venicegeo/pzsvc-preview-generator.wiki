@@ -29,7 +29,7 @@ Use sample working payload:
 Service will download the file from "pz-svcs-prevgen" s3 bucket and crop it with given bounding box info. The cropped result tif will be uploaded back up to s3 bucket "pz-svcs-prevgen-output": https://console.aws.amazon.com/s3/home?region=us-east-1#&bucket=pz-svcs-prevgen-output&prefix=
 
 
-If all goes well, the resulting received payload will be a DataResource type:
+If all goes well, the resulting received payload will be of DataResource type:
 ```
 {
   "dataType": {
